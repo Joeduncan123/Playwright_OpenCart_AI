@@ -14,7 +14,7 @@ import { Helper } from "../../utils/helper";
  * 4) Validate the product, quantity, price, total, and page errors
  */
 test(
-  "End-to-End Shopping Flow @master @sanity @regression @web @end-to-end",
+  "End-to-End Shopping Flow @master @sanity @regression @web @end-to-end @e2e",
   async ({ page, homePage, registerPage, loginPage, accountPage, productPage, cartPage }) => {
 
     const customer = {
