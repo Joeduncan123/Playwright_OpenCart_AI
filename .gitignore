@@ -8,7 +8,7 @@ node_modules/
 /playwright/.auth/
 
 # Environment & secrets
-.env.local
+.env
 
 # Test reports
 /reports/
