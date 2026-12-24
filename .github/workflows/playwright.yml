@@ -57,8 +57,8 @@ jobs:
       - name: 🎭 Install Playwright Browsers
         run: npx playwright install --with-deps
 
-      # - name: ⚙️ Create .env File
-      #   run: Copy-Item .env. .env
+      - name: ⚙️ Create .env File
+        run: Copy-Item .env. .env
 
       - name: 🧪 Run Playwright Tests
         run: |
